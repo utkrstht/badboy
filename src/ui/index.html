@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>badboy!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="title-bar">badboy! system control v1.0</div>
+        <h1 class="error-header" id="header">NEW DEVICE DETECTED</h1>
+        <div class="status-box" id="status">QUARANTINE MODE</div>
+        
+        <div id="challenge-section" style="display: block;">
+            <div class="challenge-box">A new HID device has been detected, please enter the challenge phrase below.</div>
+            <div class="challenge-box">TYPE TO RESUME:</div>
+            <div class="phrase" id="target-phrase">LOADING...</div>
+            <div class="input-line">C:\> <span id="user-input"></span></div>
+        </div>
+
+        <div class="footer">
+            Press any key to continue _
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

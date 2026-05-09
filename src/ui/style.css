@@ -1,0 +1,105 @@
+:root {
+    --dos-bg: #0000aa;
+    --dos-white: #ffffff;
+    --dos-gray: #aaaaaa;
+    --dos-yellow: #ffff55;
+    --dos-cyan: #55ffff;
+}
+
+body {
+    background-color: transparent;
+    color: var(--dos-white);
+    font-family: 'Consolas', 'Lucida Console', 'Courier New', monospace;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 95%;
+    height: 95%;
+    border: 2px solid var(--dos-white);
+    padding: 1rem;
+    box-shadow: 10px 10px 0px #000;
+    position: relative;
+    background-color: var(--dos-bg);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.title-bar {
+    background-color: var(--dos-gray);
+    color: #000;
+    padding: 2px 10px;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+    margin: -1rem -1rem 1rem -1rem;
+}
+
+.error-header {
+    color: var(--dos-yellow);
+    font-size: 2.2rem;
+    font-weight: bold;
+    margin: 0.5rem 0;
+    text-align: center;
+    text-decoration: underline;
+}
+
+.status-box {
+    font-size: 1rem;
+    margin: 0.5rem 0;
+    color: var(--dos-cyan);
+    text-align: center;
+    border: 1px dashed var(--dos-white);
+    padding: 0.3rem;
+}
+
+.challenge-box {
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    color: var(--dos-white);
+}
+
+.phrase {
+    font-size: 1.8rem;
+    margin: 0.5rem 0;
+    color: var(--dos-yellow);
+    text-align: center;
+    background: #000088;
+    padding: 0.4rem;
+    border: 1px solid var(--dos-gray);
+    word-break: break-all;
+}
+
+.input-line {
+    font-size: 1.2rem;
+    color: var(--dos-white);
+    margin-top: 0.5rem;
+}
+
+#user-input {
+    color: var(--dos-cyan);
+}
+
+#user-input::after {
+    content: "_";
+    animation: blink 0.5s step-start infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
+
+.footer {
+    margin-top: 2rem;
+    font-size: 0.8rem;
+    color: var(--dos-gray);
+    text-align: center;
+}
