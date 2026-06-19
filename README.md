@@ -1,9 +1,5 @@
 # badboy!
-badboy is a protection service against malicious USB keyboards (USB rubberduckies, hackduckies)
-
-## how it works
-it listens for new device connections, when you connect a new device, it puts it into a quarantine where all keystrokes are intercepted.
-if it detects any malicious keywords or activity, it blocks all keystrokes and does not let the keyboard execute it's payload.
+badboy is a POC protection service against malicious USB keyboards (USB rubberduckies, hackduckies)
 
 ## how to use
 first, clone the repository:  
@@ -19,4 +15,11 @@ then, run the service:
 `cd src/ && python main.py`
 
 currently you need to re-run the service every logon
+
+## ai usage
+i used ai to make the html ui thingy and link it to the service
+
+### latest commit
+ignore this
+- docs: add ai declaration
 
